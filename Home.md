@@ -8,7 +8,7 @@ More information and plenty of discussion can be found on [reddit](https://www.r
 
 ## Getting Involved
 
-A preliminary development team has been assembled and we are hard at work getting the basics set up. The site will be developed using the following languages, frameworks and tools:
+A preliminary development team has been assembled and we are hard at work getting the basics set up. The site backend will be developed using the following languages, frameworks and tools:
 
 - Python 3.5
 - Django 1.9
